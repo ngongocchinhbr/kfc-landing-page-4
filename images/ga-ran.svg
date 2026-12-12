@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Gà rán KFC giòn rụm">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff5f5"/>
+      <stop offset="100%" stop-color="#f2f2f2"/>
+    </linearGradient>
+    <linearGradient id="chickenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="55%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="16" fill="url(#bgGrad)"/>
+  <!-- Soft shadow -->
+  <ellipse cx="160" cy="212" rx="74" ry="12" fill="#000000" opacity="0.1"/>
+
+  <!-- Back Fried Chicken Pieces -->
+  <g transform="translate(105, 58) rotate(-18)">
+    <rect x="18" y="45" width="12" height="30" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <ellipse cx="24" cy="30" rx="22" ry="28" fill="url(#chickenGrad)"/>
+    <circle cx="15" cy="22" r="5" fill="#fbbf24" opacity="0.7"/>
+    <circle cx="30" cy="34" r="6" fill="#92400e" opacity="0.35"/>
+    <circle cx="24" cy="14" r="4" fill="#fcd34d" opacity="0.8"/>
+  </g>
+
+  <g transform="translate(178, 52) rotate(20)">
+    <rect x="18" y="45" width="12" height="30" rx="5" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <ellipse cx="24" cy="30" rx="22" ry="28" fill="url(#chickenGrad)"/>
+    <circle cx="17" cy="20" r="6" fill="#fbbf24" opacity="0.7"/>
+    <circle cx="32" cy="30" r="5" fill="#92400e" opacity="0.35"/>
+    <circle cx="22" cy="38" r="4" fill="#fcd34d" opacity="0.75"/>
+  </g>
+
+  <!-- Center Hero Drumstick -->
+  <g transform="translate(136, 36)">
+    <ellipse cx="24" cy="36" rx="26" ry="30" fill="url(#chickenGrad)"/>
+    <circle cx="14" cy="26" r="6" fill="#fcd34d" opacity="0.75"/>
+    <circle cx="32" cy="24" r="5" fill="#fbbf24" opacity="0.7"/>
+    <circle cx="26" cy="44" r="7" fill="#92400e" opacity="0.3"/>
+    <circle cx="16" cy="42" r="4" fill="#fde68a" opacity="0.65"/>
+  </g>
+
+  <!-- KFC-style Striped Bucket -->
+  <polygon points="98,96 222,96 206,208 114,208" fill="#ffffff" stroke="#e5e5e5" stroke-width="2"/>
+  <!-- Red Stripes clipped inside bucket trapezoid -->
+  <polygon points="98,96 123,96 131,208 114,208" fill="#f40022"/>
+  <polygon points="148,96 172,96 172,208 148,208" fill="#f40022"/>
+  <polygon points="197,96 222,96 206,208 189,208" fill="#f40022"/>
+  <!-- Bucket Rim -->
+  <rect x="92" y="88" width="136" height="14" rx="7" fill="#f40022"/>
+  <rect x="96" y="90" width="128" height="4" rx="2" fill="#ffffff" opacity="0.25"/>
+  <!-- Center Label Badge -->
+  <rect x="130" y="132" width="60" height="32" rx="6" fill="#ffffff" stroke="#f40022" stroke-width="2.5"/>
+  <text x="160" y="154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#f40022">KFC</text>
+</svg>

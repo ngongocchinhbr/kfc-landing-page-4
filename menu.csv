@@ -1,0 +1,18 @@
+﻿id,name,category,price,price_display,description,image
+ga-ran,Gà rán,Gà rán,40000,40.000 VND,Gà tươi tẩm bột chiên vàng giòn rụm theo công thức 11 loại gia vị truyền thống.,images/ga-ran.svg
+khoai-tay-chien,Khoai tây chiên,Món ăn kèm,20000,20.000 VND,"Khoai tây cắt sợi chiên giòn rụm, rắc muối mịn ăn kèm cực cuốn.",images/khoai-tay-chien.svg
+pepsi,Pepsi,Thức uống,10000,10.000 VND/ly,"Nước ngọt có gas ướp lạnh sảng khoái, cân bằng hoàn hảo cho bữa ăn nhanh.",images/pepsi.svg
+ga-quay-tieu,Gà quay tiêu,Gà rán,45000,45.000 VND,"Đùi gà quay đậm đà sốt tiêu đen thơm nồng, thịt mềm mọng nước.",images/ga-ran.svg
+canh-ga-hot-wings,Cánh gà Hot Wings (3 miếng),Gà rán,52000,52.000 VND,Ba miếng cánh gà tẩm ướp cay nồng giòn tan chuẩn vị KFC.,images/ga-ran.svg
+ga-vien-popcorn,Gà viên Popcorn,Gà rán,38000,38.000 VND,"Những viên gà không xương giòn rụm vừa miệng, tiện lợi khi thưởng thức.",images/ga-ran.svg
+burger-zinger,Burger Zinger,Burger & Cơm,55000,55.000 VND,Burger phi-lê ức gà cay giòn kết hợp xà lách tươi và sốt mayonnaise.,images/burger.svg
+burger-tom,Burger Tôm,Burger & Cơm,48000,48.000 VND,Nhân tôm chiên giòn ngọt thịt cùng rau xanh và sốt đặc trưng KFC.,images/burger.svg
+com-ga-ran,Cơm gà rán,Burger & Cơm,49000,49.000 VND,Cơm trắng dẻo thơm ăn kèm 1 miếng gà rán giòn và xà lách tươi.,images/com-ga.svg
+com-phi-le-quay,Cơm phi-lê gà quay,Burger & Cơm,52000,52.000 VND,Cơm nóng kết hợp phi-lê gà quay sốt tiêu đậm vị và rau củ.,images/com-ga.svg
+salad-bap-cai,Salad bắp cải trộn,Món ăn kèm,18000,18.000 VND,"Bắp cải tím, bắp cải trắng và cà rốt trộn sốt kem thanh mát.",images/khoai-tay-chien.svg
+pho-mai-vien,Phô mai viên (4 viên),Món ăn kèm,34000,34.000 VND,Lớp vỏ chiên giòn rụm bọc nhân phô mai kéo sợi béo ngậy.,images/khoai-tay-chien.svg
+7up,7Up,Thức uống,10000,10.000 VND/ly,Nước ngọt vị chanh tươi mát lạnh giúp giải nhiệt tức thì.,images/pepsi.svg
+banh-trung-tart,Bánh trứng (2 cái),Tráng miệng,32000,32.000 VND,Vỏ bánh ngàn lớp giòn xốp ôm trọn nhân kem trứng nướng béo mịn.,images/trang-mieng.svg
+combo-ga-ran,Combo Gà Rán Tiết Kiệm,Combo,65000,65.000 VND,"Gồm 1 miếng Gà rán, 1 phần Khoai tây chiên và 1 ly Pepsi mát lạnh.",images/combo.svg
+cocacola,cocacola,Thức uống,10000,10.000 VND/ly,Nước ngọt vị chanh tươi mát lạnh giúp giải nhiệt tức thì.,images/pepsi.svg
+sprite,sprite,Thức uống,10000,10.000 VND/ly,Nước ngọt vị chanh tươi mát lạnh giúp giải nhiệt tức thì.,images/pepsi.svg

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Combo KFC tiết kiệm">
+  <defs>
+    <linearGradient id="bgCombo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff5f5"/>
+      <stop offset="100%" stop-color="#f2f2f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="16" fill="url(#bgCombo)"/>
+  <ellipse cx="160" cy="212" rx="105" ry="12" fill="#000000" opacity="0.1"/>
+
+  <!-- Pepsi Cup (Back Right) -->
+  <g transform="translate(188, 34) scale(0.76)">
+    <path d="M56,50 L68,14 L86,10" fill="none" stroke="#f40022" stroke-width="8" stroke-linecap="round"/>
+    <polygon points="16,56 96,56 84,186 28,186" fill="#004b93"/>
+    <rect x="10" y="44" width="92" height="13" rx="5" fill="#f2f2f2" stroke="#d4d4d4" stroke-width="2"/>
+    <circle cx="56" cy="118" r="22" fill="#ffffff"/>
+    <path d="M36,120 Q56,104 76,110 L76,98 L36,98 Z" fill="#f40022"/>
+  </g>
+
+  <!-- Fries Box (Left) -->
+  <g transform="translate(46, 70) scale(0.75)">
+    <rect x="34" y="16" width="12" height="62" rx="4" transform="rotate(-10 40 47)" fill="#fde047"/>
+    <rect x="52" y="8" width="12" height="68" rx="4" fill="#facc15"/>
+    <rect x="70" y="16" width="12" height="62" rx="4" transform="rotate(10 76 47)" fill="#fde047"/>
+    <path d="M22,64 Q58,80 94,64 L84,152 Q58,158 32,152 Z" fill="#f40022"/>
+  </g>
+
+  <!-- Fried Chicken Bucket (Center Front) -->
+  <g transform="translate(96, 78) scale(0.84)">
+    <ellipse cx="64" cy="36" rx="22" ry="26" fill="#d97706"/>
+    <ellipse cx="90" cy="40" rx="20" ry="24" fill="#b45309"/>
+    <polygon points="24,62 128,62 114,158 38,158" fill="#ffffff" stroke="#e5e5e5" stroke-width="2"/>
+    <polygon points="24,62 45,62 52,158 38,158" fill="#f40022"/>
+    <polygon points="66,62 86,62 86,158 66,158" fill="#f40022"/>
+    <polygon points="107,62 128,62 114,158 100,158" fill="#f40022"/>
+    <rect x="18" y="54" width="116" height="12" rx="6" fill="#f40022"/>
+    <rect x="50" y="92" width="52" height="28" rx="5" fill="#ffffff" stroke="#f40022" stroke-width="2"/>
+    <text x="76" y="112" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="14" fill="#f40022">COMBO</text>
+  </g>
+</svg>

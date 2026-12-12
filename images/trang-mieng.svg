@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Tráng miệng KFC">
+  <defs>
+    <linearGradient id="bgSweet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff5f5"/>
+      <stop offset="100%" stop-color="#f2f2f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="16" fill="url(#bgSweet)"/>
+  <ellipse cx="160" cy="212" rx="68" ry="11" fill="#000000" opacity="0.1"/>
+
+  <!-- Egg Tart on Left -->
+  <g transform="translate(64, 118)">
+    <polygon points="8,42 96,42 84,82 20,82" fill="#d97706"/>
+    <ellipse cx="52" cy="42" rx="46" ry="16" fill="#f59e0b"/>
+    <ellipse cx="52" cy="41" rx="36" ry="11" fill="#fde047"/>
+    <ellipse cx="44" cy="39" rx="10" ry="3.5" fill="#92400e" opacity="0.45"/>
+  </g>
+
+  <!-- Ice Cream Cone on Right -->
+  <g transform="translate(176, 40)">
+    <polygon points="22,94 68,94 45,166" fill="#f59e0b" stroke="#d97706" stroke-width="2"/>
+    <line x1="30" y1="112" x2="60" y2="112" stroke="#d97706" stroke-width="1.5"/>
+    <line x1="36" y1="130" x2="54" y2="130" stroke="#d97706" stroke-width="1.5"/>
+    <!-- Vanilla Swirl -->
+    <ellipse cx="45" cy="86" rx="26" ry="14" fill="#ffffff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <ellipse cx="45" cy="68" rx="20" ry="12" fill="#ffffff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <path d="M31,58 Q45,26 57,54 Q52,62 45,62 Q36,62 31,58 Z" fill="#ffffff" stroke="#e5e5e5" stroke-width="1.5"/>
+    <!-- Red Cherry/Drizzle Accent -->
+    <circle cx="46" cy="36" r="6" fill="#f40022"/>
+  </g>
+</svg>

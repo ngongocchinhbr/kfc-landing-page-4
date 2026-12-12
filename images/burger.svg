@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Burger gà giòn KFC">
+  <defs>
+    <linearGradient id="bgBurger" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff5f5"/>
+      <stop offset="100%" stop-color="#f2f2f2"/>
+    </linearGradient>
+    <linearGradient id="bunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="16" fill="url(#bgBurger)"/>
+  <ellipse cx="160" cy="206" rx="84" ry="12" fill="#000000" opacity="0.1"/>
+
+  <!-- Bottom Bun -->
+  <path d="M84,162 Q84,192 160,192 Q236,192 236,162 Z" fill="url(#bunGrad)"/>
+
+  <!-- Crispy Chicken Patty -->
+  <rect x="74" y="130" width="172" height="32" rx="14" fill="#b45309"/>
+  <rect x="78" y="133" width="164" height="14" rx="8" fill="#d97706"/>
+
+  <!-- Cheese Slice -->
+  <polygon points="88,128 232,128 212,146 160,136 108,146" fill="#fde047"/>
+
+  <!-- Fresh Lettuce -->
+  <path d="M76,126 Q94,114 112,126 Q130,114 148,126 Q166,114 184,126 Q202,114 220,126 Q234,116 244,126 L236,136 L84,136 Z" fill="#22c55e"/>
+
+  <!-- Red Tomato -->
+  <rect x="92" y="110" width="136" height="10" rx="5" fill="#f40022"/>
+
+  <!-- Top Bun -->
+  <path d="M82,112 C82,56 238,56 238,112 Z" fill="url(#bunGrad)"/>
+  <!-- Sesame seeds -->
+  <g fill="#fef3c7">
+    <ellipse cx="122" cy="84" rx="5" ry="2.5" transform="rotate(-18 122 84)"/>
+    <ellipse cx="152" cy="74" rx="5" ry="2.5" transform="rotate(10 152 74)"/>
+    <ellipse cx="186" cy="80" rx="5" ry="2.5" transform="rotate(22 186 80)"/>
+    <ellipse cx="140" cy="96" rx="5" ry="2.5" transform="rotate(-8 140 96)"/>
+    <ellipse cx="174" cy="95" rx="5" ry="2.5" transform="rotate(12 174 95)"/>
+  </g>
+</svg>

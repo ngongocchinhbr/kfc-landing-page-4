@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Ly Pepsi mát lạnh">
+  <defs>
+    <linearGradient id="bgPepsi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0f7ff"/>
+      <stop offset="100%" stop-color="#f2f2f2"/>
+    </linearGradient>
+    <linearGradient id="cupGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#004b93"/>
+      <stop offset="50%" stop-color="#005cb4"/>
+      <stop offset="100%" stop-color="#003d7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="16" fill="url(#bgPepsi)"/>
+  <ellipse cx="160" cy="214" rx="56" ry="10" fill="#000000" opacity="0.1"/>
+
+  <!-- Red Straw -->
+  <path d="M168,78 L182,30 L206,24" fill="none" stroke="#f40022" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M168,78 L182,30 L206,24" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+
+  <!-- Cup Body -->
+  <polygon points="112,82 208,82 194,208 126,208" fill="url(#cupGrad)"/>
+  <!-- Subtle highlight -->
+  <polygon points="122,82 138,82 136,208 129,208" fill="#ffffff" opacity="0.14"/>
+
+  <!-- Cup Lid -->
+  <rect x="105" y="70" width="110" height="14" rx="6" fill="#f2f2f2" stroke="#d4d4d4" stroke-width="2"/>
+  <rect x="115" y="63" width="90" height="8" rx="4" fill="#ffffff" stroke="#d4d4d4" stroke-width="1.5"/>
+
+  <!-- Pepsi Globe Logo -->
+  <circle cx="160" cy="142" r="30" fill="#ffffff"/>
+  <clipPath id="globeClip">
+    <circle cx="160" cy="142" r="27"/>
+  </clipPath>
+  <g clip-path="url(#globeClip)">
+    <rect x="130" y="112" width="60" height="60" fill="#004b93"/>
+    <path d="M130,145 Q155,126 190,132 L190,112 L130,112 Z" fill="#f40022"/>
+    <path d="M130,145 Q158,128 190,132 Q162,150 130,156 Z" fill="#ffffff"/>
+  </g>
+  <text x="160" y="191" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="13" letter-spacing="1.5" fill="#ffffff">PEPSI</text>
+</svg>
